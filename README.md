@@ -63,6 +63,10 @@ The protocol and deliverables are in English. Some notebooks (NHANES, MIDUS, Vit
 ### Class 11: data management and legal compliance
 - [Session11_DMP_and_Compliance_Checklist_Aly_Gallo.docx](Session11_DMP_and_Compliance_Checklist_Aly_Gallo.docx): seven-section Data Management Plan and the twelve-point checklist, with the real access status of each data source. No formal data-access request has been filed yet and there is no data-use agreement or ethics approval; the open checklist items are listed with the action that closes each one. No patient data are in this repository.
 
+### Class 12: algorithmic bias audit
+- [Session12_Bias_Audit_Report_Aly_Gallo.pdf](Session12_Bias_Audit_Report_Aly_Gallo.pdf): audit report on the COMPAS recidivism data with sex as the protected attribute (disparate impact, statistical parity difference, equal and average odds differences, and a Reweighing mitigation), with my clinical reading of the results.
+- [Session12_Workshop_Bias_Audit_Aly_Gallo.ipynb](Session12_Workshop_Bias_Audit_Aly_Gallo.ipynb): the workshop notebook as I ran it in Google Colab, with the section 3 cell completed and the outputs saved. This is a course exercise on a public dataset, not an analysis of the ChroniCare-AI data.
+
 ### Class 7: baselines, seeds, ablation, documentation
 - Notebook with exercises 1 to 6: [BSI_NHANES_ejercicios_1a6_ModelCard_Datasheet.ipynb](BSI_NHANES_ejercicios_1a6_ModelCard_Datasheet.ipynb).
 - Documentation: [MODEL_CARD.md](MODEL_CARD.md) and [DATASHEET.md](DATASHEET.md).
