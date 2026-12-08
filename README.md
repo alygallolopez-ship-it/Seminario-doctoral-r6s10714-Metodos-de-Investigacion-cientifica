@@ -19,7 +19,7 @@ This repository is the cumulative record of my work for Classes 1–7. The docto
 
 ## Language and use of AI
 
-The protocol and deliverables are in English. Some notebooks (NHANES, MIDUS, VitalDB rehearsal, Notebook 6) and the column names of their CSV tables are in Spanish; each folder README gives an English glossary of the columns. Parts of this repository were prepared with the assistance of Claude (Anthropic): some commits are authored as "Claude", and the first screening pass of the systematic review was AI-assisted with a single human reviewer (see the method note in the PubMed screening sheet). The author is responsible for all content.
+The protocol and deliverables are in English. Some notebooks (NHANES, MIDUS, VitalDB rehearsal, Notebook 6) and the column names of their CSV tables are in Spanish; each folder README gives an English glossary of the columns. Parts of this repository were prepared with the assistance of Claude (Anthropic): some commits are authored as "Claude", and the first screening pass of the systematic review was AI-assisted with a single human reviewer (see the method note in the PubMed screening sheet). The author is responsible for all content. My personal AI-use policy is in [Session13_Personal_AI_Use_Policy_Aly_Gallo.docx](Session13_Personal_AI_Use_Policy_Aly_Gallo.docx).
 
 ## Where to look
 
@@ -47,6 +47,7 @@ The protocol and deliverables are in English. Some notebooks (NHANES, MIDUS, Vit
 | 6 | Reproducibility audit (Biolearn) | [Git_audit_Biolearn_Aly_FINAL.ipynb](Git_audit_Biolearn_Aly_FINAL.ipynb) | Complete |
 | 7 | Baselines, seeds, ablation, Model Card, Datasheet, scorecard | [BSI_NHANES_ejercicios_1a6_ModelCard_Datasheet.ipynb](BSI_NHANES_ejercicios_1a6_ModelCard_Datasheet.ipynb) | Complete for NHANES; exploratory |
 | 11 | Data Management Plan and legal compliance checklist | [Session11_DMP_and_Compliance_Checklist_Aly_Gallo.docx](Session11_DMP_and_Compliance_Checklist_Aly_Gallo.docx) | Plan complete; checklist 4 Yes, 2 N/A, 6 pending (they depend on IETSI, the hospital and the ethics committee) |
+| 13 | Retracted-article case analysis and personal AI-use policy | [Session13_Retracted_Article_Analysis_Aly_Gallo.docx](Session13_Retracted_Article_Analysis_Aly_Gallo.docx), [Session13_Personal_AI_Use_Policy_Aly_Gallo.docx](Session13_Personal_AI_Use_Policy_Aly_Gallo.docx) | Complete |
 
 ## Details by class
 
@@ -66,6 +67,10 @@ The protocol and deliverables are in English. Some notebooks (NHANES, MIDUS, Vit
 ### Class 12: algorithmic bias audit
 - [Session12_Bias_Audit_Report_Aly_Gallo.pdf](Session12_Bias_Audit_Report_Aly_Gallo.pdf): audit report on the COMPAS recidivism data with sex as the protected attribute (disparate impact, statistical parity difference, equal and average odds differences, and a Reweighing mitigation), with my clinical reading of the results.
 - [Session12_Workshop_Bias_Audit_Aly_Gallo.ipynb](Session12_Workshop_Bias_Audit_Aly_Gallo.ipynb): the workshop notebook as I ran it in Google Colab, with the section 3 cell completed and the outputs saved. This is a course exercise on a public dataset, not an analysis of the ChroniCare-AI data.
+
+### Class 13: retracted-article case and personal AI-use policy
+- [Session13_Retracted_Article_Analysis_Aly_Gallo.docx](Session13_Retracted_Article_Analysis_Aly_Gallo.docx): analysis of Singh et al. (2022), retracted by Hindawi in 2023: metadata, type of violation, detection, system analysis, and a check of Table 1 (the recalculated F1 does not match the table for four models; this is a suspicion, not proof).
+- [Session13_Personal_AI_Use_Policy_Aly_Gallo.docx](Session13_Personal_AI_Use_Policy_Aly_Gallo.docx): my personal AI-use policy (green, amber and red zones), the disclosure statement and the prompt log. It declares that part of the amber use had no prior approval from my supervisor and that I will request it from now on.
 
 ### Class 7: baselines, seeds, ablation, documentation
 - Notebook with exercises 1 to 6: [BSI_NHANES_ejercicios_1a6_ModelCard_Datasheet.ipynb](BSI_NHANES_ejercicios_1a6_ModelCard_Datasheet.ipynb).
