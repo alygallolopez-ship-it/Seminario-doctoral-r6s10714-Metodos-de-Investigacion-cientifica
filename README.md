@@ -2,9 +2,15 @@
 
 **Student:** Aly Gallo López · PhD in Deep Tech, FISI-UNMSM
 
-This repository is the cumulative record of my work for Classes 1–7 and 11–13. The doctoral project is **ChroniCare-AI**: a multimodal-temporal Biological State Index (BSI) built from hospital electronic health records, used to test whether biological state constrains *Adaptive Capacity*, defined as recovery after a physiological perturbation (the Biological State Hypothesis). The project follows the Design Science Research paradigm. Each item below links the evidence and states honestly what is complete and what is still pending. Nothing here contains patient data or data under a data-use agreement.
+This repository is the cumulative record of my work for Classes 1–7 and 11–14. The doctoral project is **ChroniCare-AI**: a multimodal-temporal Biological State Index (BSI) built from hospital electronic health records, used to test whether biological state constrains *Adaptive Capacity*, defined as recovery after a physiological perturbation (the Biological State Hypothesis). The project follows the Design Science Research paradigm. Each item below links the evidence and states honestly what is complete and what is still pending. Nothing here contains patient data or data under a data-use agreement.
 
 ## Latest update (8 December 2026)
+
+- **Protocol v09** ([protocolo_v09_EN.docx](protocolo_v09_EN.docx)) is now the current protocol. It replaces v0.5.1 and is organised in three stages: (1) development and evaluation of the BSI-EHR with MIMIC-IV, (2) external replication of the association with real data from the Hospital Nacional Edgardo Rebagliati Martins, and (3) projection to chronic-disease incidence. Each stage has its own question, hypothesis, method and decision rule. The primary analysis uses the first eligible event per patient; the master seed (20261208) and the 20/80 development/analysis split are fixed in the text.
+- **Class 14** (self-review of my own protocol) is indexed below: [Session14_Protocol_Self_Review_Aly_Gallo.docx](Session14_Protocol_Self_Review_Aly_Gallo.docx), with the decision table of the changes between v08 and v09.
+- No patient data and no data under a data-use agreement are in this repository. v09 is a protocol: the registration in OSF, the ethics approvals and the data access it describes are still pending.
+
+## Earlier update (8 December 2026, Classes 11–13)
 
 - **Classes 11 to 13 are now fully indexed** below: the Data Management Plan and legal compliance checklist (Class 11), the algorithmic bias audit (Class 12), and the retracted-article analysis together with my personal AI-use policy (Class 13).
 - The deliverables are in English. The Spanish working versions are not part of this repository.
@@ -36,7 +42,7 @@ The protocol and deliverables are in English. Some notebooks (NHANES, MIDUS, Vit
 | Baselines, seeds, ablation | [BSI_NHANES_ejercicios_1a6_ModelCard_Datasheet.ipynb](BSI_NHANES_ejercicios_1a6_ModelCard_Datasheet.ipynb) |
 | Reproducibility audit | [Git_audit_Biolearn_Aly_FINAL.ipynb](Git_audit_Biolearn_Aly_FINAL.ipynb) |
 | Model Card and Datasheet | [MODEL_CARD.md](MODEL_CARD.md), [DATASHEET.md](DATASHEET.md) |
-| Current protocol | [protocolo_v0.5.1.docx](protocolo_v0.5.1.docx) |
+| Current protocol | [protocolo_v09_EN.docx](protocolo_v09_EN.docx) |
 | Reference article (open access, CC BY 4.0) | [s41746-022-00712-8.pdf](s41746-022-00712-8.pdf): Kline A. et al. (2022), *Multimodal machine learning in precision health: a scoping review*, npj Digital Medicine, doi:10.1038/s41746-022-00712-8. Redistributed under the CC BY 4.0 licence of the article. |
 | Limitations and next steps | section *What is not done* below |
 
@@ -46,7 +52,7 @@ The protocol and deliverables are in English. Some notebooks (NHANES, MIDUS, Vit
 |---|---|---|---|
 | 1 | Research idea and paradigm | [entregable1_final_EN.docx](entregable1_final_EN.docx) | Complete |
 | 2 | Method-fit matrix | [entregable2_final_EN.docx](entregable2_final_EN.docx) | Complete |
-| 3 | Research protocol, null simulation and VitalDB rehearsal | [protocolo_v0.5.1.docx](protocolo_v0.5.1.docx) | v0.5.1 written; waiting for Dr. Gaur's evaluation of the primary test |
+| 3 | Research protocol, null simulation and VitalDB rehearsal | [protocolo_v09_EN.docx](protocolo_v09_EN.docx) | v09 written (8 Dec 2026); earlier versions kept as history |
 | 4 | Systematic review (PRISMA 2020), version 2 | [chronicare-prisma-recovery](chronicare-prisma-recovery/README.md) | v2 complete |
 | 5 | Reproducible ML pipeline | [Chronicare-ml-pipeline](https://github.com/alygallolopez-ship-it/Chronicare-ml-pipeline) (separate repository) | Complete |
 | 6 | Reproducibility audit (Biolearn) | [Git_audit_Biolearn_Aly_FINAL.ipynb](Git_audit_Biolearn_Aly_FINAL.ipynb) | Complete |
@@ -54,11 +60,12 @@ The protocol and deliverables are in English. Some notebooks (NHANES, MIDUS, Vit
 | 11 | Data Management Plan and legal compliance checklist | [Session11_DMP_and_Compliance_Checklist_Aly_Gallo.docx](Session11_DMP_and_Compliance_Checklist_Aly_Gallo.docx) | Plan complete; checklist 4 Yes, 2 N/A, 6 pending (they depend on IETSI, the hospital and the ethics committee) |
 | 12 | Algorithmic bias audit (COMPAS, sex) | [Session12_Bias_Audit_Report_Aly_Gallo.pdf](Session12_Bias_Audit_Report_Aly_Gallo.pdf), [Session12_Workshop_Bias_Audit_Aly_Gallo.ipynb](Session12_Workshop_Bias_Audit_Aly_Gallo.ipynb) | Complete; course exercise on a public dataset |
 | 13 | Retracted-article case analysis and personal AI-use policy | [Session13_Retracted_Article_Analysis_Aly_Gallo.docx](Session13_Retracted_Article_Analysis_Aly_Gallo.docx), [Session13_Personal_AI_Use_Policy_Aly_Gallo.docx](Session13_Personal_AI_Use_Policy_Aly_Gallo.docx) | Complete |
+| 14 | Self-review of my own protocol (v08 reviewed, v09 submitted) | [Session14_Protocol_Self_Review_Aly_Gallo.docx](Session14_Protocol_Self_Review_Aly_Gallo.docx), [protocolo_v09_EN.docx](protocolo_v09_EN.docx) | Complete |
 
 ## Details by class
 
 ### Class 3: protocol and pre-data work
-- **Current protocol:** [protocolo_v0.5.1.docx](protocolo_v0.5.1.docx). History: [protocolo_v0.4.docx](protocolo_v0.4.docx), [protocolo_v0.3_EN.docx](protocolo_v0.3_EN.docx), [protocolo_FINAL.docx](protocolo_FINAL.docx), [addendum_v3_EN.docx](addendum_v3_EN.docx), [addendum_FINAL_EN.docx](addendum_FINAL_EN.docx).
+- **Current protocol:** [protocolo_v09_EN.docx](protocolo_v09_EN.docx) (version 09, 8 December 2026). History: [protocolo_v0.5.1.docx](protocolo_v0.5.1.docx), [protocolo_v0.4.docx](protocolo_v0.4.docx), [protocolo_v0.3_EN.docx](protocolo_v0.3_EN.docx), [protocolo_FINAL.docx](protocolo_FINAL.docx), [addendum_v3_EN.docx](addendum_v3_EN.docx), [addendum_FINAL_EN.docx](addendum_FINAL_EN.docx).
 - **Null simulation of the ceiling contrast** (supports protocol §6.4.7): [BSI_simulacion_nula_PE3_v2_completa.ipynb](BSI_simulacion_nula_PE3_v2_completa.ipynb). This is the **earlier** null simulation (simple slope on the recovered fraction, 150 repetitions); the more complete one is Notebook 6 below. Provisional until real sampling and noise are known.
 - **Simulation of the full PE3 pipeline (Notebook 6)**, written in response to Dr. Gaur's review: [simulation_full_pipeline](simulation_full_pipeline/README.md). Same outcome and same process as the primary test, a calibration grid of coupling × noise, at least 1,000 repetitions with Monte Carlo error, power and sufficiency criteria. All simulated; the assumptions stand until the hospital data dictionary is available.
 - **Rehearsal on real public data** (VitalDB, open dataset, CC BY 4.0): notebooks 01 to 05 in [chronicare-prisma-recovery/vitaldb_rehearsal](chronicare-prisma-recovery/vitaldb_rehearsal). It tests feasibility, measurement noise, coupling and statistical power. Main lesson: the primary test needs far more patients with two pre-operative draws than VitalDB offers. Exploratory. Protocol v0.5.1 adopts the average association as the primary test and keeps the ceiling contrast as the secondary confirmatory analysis; this choice is pending Dr. Gaur's evaluation.
@@ -82,6 +89,9 @@ The protocol and deliverables are in English. Some notebooks (NHANES, MIDUS, Vit
 - Notebook with exercises 1 to 6: [BSI_NHANES_ejercicios_1a6_ModelCard_Datasheet.ipynb](BSI_NHANES_ejercicios_1a6_ModelCard_Datasheet.ipynb).
 - Documentation: [MODEL_CARD.md](MODEL_CARD.md) and [DATASHEET.md](DATASHEET.md).
 
+### Class 14: self-review of my own protocol
+- [Session14_Protocol_Self_Review_Aly_Gallo.docx](Session14_Protocol_Self_Review_Aly_Gallo.docx): self-review of protocol v08 (scores, findings labelled fatal and fixable, one real strength), the decision table, the rewritten sections and the answers to the three checks (seeds and partition, non-independent data, power with real sizes). The revised protocol is [protocolo_v09_EN.docx](protocolo_v09_EN.docx). The main open point it records is that the severity scale S may not be computable outside the ICU in MIMIC-IV; v09 fixes a decision rule for it before the count.
+
 ## Supporting analyses (evidence behind Class 7 and protocol §4)
 
 - [BSI_NHANES_v4_1_tiempo_hasta_evento.ipynb](BSI_NHANES_v4_1_tiempo_hasta_evento.ipynb): the primary NHANES analysis (public CDC data, downloaded by the notebook). Written in Spanish.
@@ -94,8 +104,8 @@ The protocol and deliverables are in English. Some notebooks (NHANES, MIDUS, Vit
 - **The BSI added a small gain in NHANES** (ΔC +0.007, 95% CI 0.003 to 0.011) that did **not** exceed the same markers used as continuous variables, and it added nothing in MIDUS. Reported as findings, not hidden.
 - **Exercises 1–3 are exploratory**, run after the primary analysis was fixed and on the same data. The domain ablation is post hoc and does not change the BSI definition.
 - **Not assessed:** calibration, net benefit, external validation. Licence of this repository: MIT (see `LICENSE`). DOI: not yet assigned (Zenodo planned).
-- **Sample-size numbers for PE3 are provisional**, from a parametric simulation with assumed noise. The calibration over a grid of coupling and noise values has now been run in [Notebook 6](simulation_full_pipeline/README.md) (simulated data, assumed generator); the protocol text (§6.4.7) has **not been updated** with it yet.
-- **Pending decisions and registration:** protocol v0.5.1 is written and uploaded; it proposes the mean-level association as primary and the ceiling contrast as secondary confirmatory (based on the VitalDB rehearsal), which differs from the ceiling-first recommendation. It waits for Dr. Gaur's evaluation. OSF pre-registration comes after that (and after the empirical simulation); UNMSM ethics committee (not yet open for filing); data access from the hospital (in process).
+- **Sample-size numbers for PE3 are provisional**, from a parametric simulation with assumed noise. The calibration over a grid of coupling and noise values has now been run in [Notebook 6](simulation_full_pipeline/README.md) (simulated data, assumed generator); protocol v09 cites simulation 7 for the quantile contrast, and its sample size (about 790 patients in the analysis sample) comes from an analytic calculation that is to be confirmed by simulation with the real source before registration.
+- **Pending decisions and registration:** protocol v09 is written and uploaded. It takes the mean-level association as the only confirmatory analysis of stage 1; the ceiling contrast is exploratory (its power in simulation was at most 0.06). Still pending: the blind feasibility count in MIMIC-IV, OSF registration of stage 1 (after an independent biostatistical review), the formal data-access request to the hospital (to be filed before 28 February 2027), and the UNMSM ethics committee (not yet open for filing).
 - **Systematic review v2:** one reviewer, one pass; the risk-of-bias table is a draft without a second reviewer. The VitalDB numbers are a rehearsal with assumed noise and an approximate coupling estimate, not results about the hypothesis.
 
 ## How to reproduce
