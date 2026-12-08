@@ -2,9 +2,14 @@
 
 **Student:** Aly Gallo López · PhD in Deep Tech, FISI-UNMSM
 
-This repository is the cumulative record of my work for Classes 1–7. The doctoral project is **ChroniCare-AI**: a multimodal-temporal Biological State Index (BSI) built from hospital electronic health records, used to test whether biological state constrains *Adaptive Capacity*, defined as recovery after a physiological perturbation (the Biological State Hypothesis). The project follows the Design Science Research paradigm. Each item below links the evidence and states honestly what is complete and what is still pending. Nothing here contains patient data or data under a data-use agreement.
+This repository is the cumulative record of my work for Classes 1–7 and 11–13. The doctoral project is **ChroniCare-AI**: a multimodal-temporal Biological State Index (BSI) built from hospital electronic health records, used to test whether biological state constrains *Adaptive Capacity*, defined as recovery after a physiological perturbation (the Biological State Hypothesis). The project follows the Design Science Research paradigm. Each item below links the evidence and states honestly what is complete and what is still pending. Nothing here contains patient data or data under a data-use agreement.
 
-## Latest update (17 November 2026)
+## Latest update (8 December 2026)
+
+- **Classes 11 to 13 are now fully indexed** below: the Data Management Plan and legal compliance checklist (Class 11), the algorithmic bias audit (Class 12), and the retracted-article analysis together with my personal AI-use policy (Class 13).
+- The deliverables are in English. The Spanish working versions are not part of this repository.
+
+## Earlier update (17 November 2026)
 
 - The five **VitalDB rehearsal notebooks (01 to 05)** were re-run from start to finish in Google Colab on 17 Nov 2026 and are saved with their outputs, the nine CSV tables, SHA-256 fingerprints and all library versions ([README](chronicare-prisma-recovery/vitaldb_rehearsal/README.md)). The numbers are identical to the 27 Oct run.
 - **Notebook 6** (simulation of the full PE3 pipeline, with a calibration grid and Monte Carlo error) is in [simulation_full_pipeline](simulation_full_pipeline/README.md). All simulated.
@@ -47,6 +52,7 @@ The protocol and deliverables are in English. Some notebooks (NHANES, MIDUS, Vit
 | 6 | Reproducibility audit (Biolearn) | [Git_audit_Biolearn_Aly_FINAL.ipynb](Git_audit_Biolearn_Aly_FINAL.ipynb) | Complete |
 | 7 | Baselines, seeds, ablation, Model Card, Datasheet, scorecard | [BSI_NHANES_ejercicios_1a6_ModelCard_Datasheet.ipynb](BSI_NHANES_ejercicios_1a6_ModelCard_Datasheet.ipynb) | Complete for NHANES; exploratory |
 | 11 | Data Management Plan and legal compliance checklist | [Session11_DMP_and_Compliance_Checklist_Aly_Gallo.docx](Session11_DMP_and_Compliance_Checklist_Aly_Gallo.docx) | Plan complete; checklist 4 Yes, 2 N/A, 6 pending (they depend on IETSI, the hospital and the ethics committee) |
+| 12 | Algorithmic bias audit (COMPAS, sex) | [Session12_Bias_Audit_Report_Aly_Gallo.pdf](Session12_Bias_Audit_Report_Aly_Gallo.pdf), [Session12_Workshop_Bias_Audit_Aly_Gallo.ipynb](Session12_Workshop_Bias_Audit_Aly_Gallo.ipynb) | Complete; course exercise on a public dataset |
 | 13 | Retracted-article case analysis and personal AI-use policy | [Session13_Retracted_Article_Analysis_Aly_Gallo.docx](Session13_Retracted_Article_Analysis_Aly_Gallo.docx), [Session13_Personal_AI_Use_Policy_Aly_Gallo.docx](Session13_Personal_AI_Use_Policy_Aly_Gallo.docx) | Complete |
 
 ## Details by class
